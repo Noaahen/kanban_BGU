@@ -1,3 +1,5 @@
 .vs/
 *.vsidx
 *.suo
+**/bin/
+**/obj/
