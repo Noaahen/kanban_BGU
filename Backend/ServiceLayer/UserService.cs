@@ -6,9 +6,9 @@ using System.Threading.Tasks;
 
 namespace Backend.ServiceLayer
 {
-    internal class UserService
+    public class UserService
     {
-        private object userFacade;
+        private object _userFacade;
 
         /// <summary>
         /// Attempts to log in a user with the provided credentials.

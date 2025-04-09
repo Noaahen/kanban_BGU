@@ -6,9 +6,9 @@ using System.Threading.Tasks;
 
 namespace Backend.ServiceLayer
 {
-    internal class BoardService
+    public class BoardService
     {
-        private object boardFacade;
+        private object _boardFacade;
 
         /// <summary>
         /// Creates a new board for a user.
@@ -49,7 +49,7 @@ namespace Backend.ServiceLayer
         /// <exception cref="ArgumentOutOfRangeException">If limit is negative.</exception>
         /// <precondition>Board and column must exist and belong to the user.</precondition>
         /// <postcondition>The column's task limit is updated.</postcondition>
-        public Response<object> LimitColumn(string boardName, string column, int limit, string email)
+        public Response<object> LimitColumn(string boardName, int column, int limit, string email)
         {
             throw new NotImplementedException();
         }

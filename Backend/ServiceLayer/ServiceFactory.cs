@@ -6,11 +6,11 @@ using System.Threading.Tasks;
 
 namespace Backend.ServiceLayer
 {
-    internal class ServiceFactory
+    public class ServiceFactory
     {
-        public UserService US { get; private set; }
-        public BoardService BS { get; private set; }
-        public TaskService TS { get; private set; }
+        public UserService Us { get; private set; }
+        public BoardService Bs { get; private set; }
+        public TaskService Ts { get; private set; }
 
         /// <summary>
         /// Initializes all services and their dependencies.

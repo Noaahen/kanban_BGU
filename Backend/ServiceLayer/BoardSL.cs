@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace Backend.ServiceLayer
 {
-    internal class BoardSL
+    public class BoardSL
     {
         public string Name { get; set; }
         public List<TaskSL> Backlog { get; set; }

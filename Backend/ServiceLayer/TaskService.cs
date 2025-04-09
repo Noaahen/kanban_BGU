@@ -6,9 +6,9 @@ using System.Threading.Tasks;
 
 namespace Backend.ServiceLayer
 {
-    internal class TaskService
+    public class TaskService
     {
-        private object boardFacade;
+        private object _boardFacade;
 
         /// <summary>
         /// Adds a new task to a board's backlog.

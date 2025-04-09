@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace Backend.ServiceLayer
 {
-    internal class TaskSL
+    public class TaskSL
     {
         public string Title { get; set; }
         public string Due { get; set; }

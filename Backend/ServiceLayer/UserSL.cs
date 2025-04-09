@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace Backend.ServiceLayer
 {
-    internal class UserSL
+    public class UserSL
     {
         public string Username { get; set; }
         public string Password { get; set; }
