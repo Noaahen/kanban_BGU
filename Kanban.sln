@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Backend", "Backend\Backend.csproj", "{A7F50965-D318-4A1B-8EAD-ECADA26D32C7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BackendTests", "BackendTests\BackendTests.csproj", "{89C72963-9C9A-4109-AC1B-0ED7122AFFE8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A7F50965-D318-4A1B-8EAD-ECADA26D32C7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A7F50965-D318-4A1B-8EAD-ECADA26D32C7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A7F50965-D318-4A1B-8EAD-ECADA26D32C7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A7F50965-D318-4A1B-8EAD-ECADA26D32C7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{89C72963-9C9A-4109-AC1B-0ED7122AFFE8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{89C72963-9C9A-4109-AC1B-0ED7122AFFE8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{89C72963-9C9A-4109-AC1B-0ED7122AFFE8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{89C72963-9C9A-4109-AC1B-0ED7122AFFE8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CCFF94B8-65B8-40AC-BFAE-DFC3596F7A9C}
+	EndGlobalSection
+EndGlobal
