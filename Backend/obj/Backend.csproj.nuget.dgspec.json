@@ -1,15 +1,15 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\NoaHe\\Source\\Repos\\kanban-2025-2025-21\\Backend\\Backend.csproj": {}
+    "C:\\Users\\NoaHe\\source\\repos\\kanban-2025-2025-21\\Backend\\Backend.csproj": {}
   },
   "projects": {
-    "C:\\Users\\NoaHe\\Source\\Repos\\kanban-2025-2025-21\\Backend\\Backend.csproj": {
+    "C:\\Users\\NoaHe\\source\\repos\\kanban-2025-2025-21\\Backend\\Backend.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\NoaHe\\Source\\Repos\\kanban-2025-2025-21\\Backend\\Backend.csproj",
+        "projectUniqueName": "C:\\Users\\NoaHe\\source\\repos\\kanban-2025-2025-21\\Backend\\Backend.csproj",
         "projectName": "Backend",
-        "projectPath": "C:\\Users\\NoaHe\\Source\\Repos\\kanban-2025-2025-21\\Backend\\Backend.csproj",
+        "projectPath": "C:\\Users\\NoaHe\\source\\repos\\kanban-2025-2025-21\\Backend\\Backend.csproj",
         "packagesPath": "C:\\Users\\NoaHe\\.nuget\\packages\\",
         "outputPath": "C:\\Users\\NoaHe\\source\\repos\\kanban-2025-2025-21\\Backend\\obj\\",
         "projectStyle": "PackageReference",
