@@ -1,7 +1,24 @@
 {
   "format": 1,
   "restore": {
+<<<<<<< HEAD
     "C:\\Users\\NoaHe\\source\\repos\\kanban-2025-2025-21\\Backend\\Backend.csproj": {}
+=======
+<<<<<<< HEAD
+    "C:\\Users\\Idan\\source\\repos\\kanban-2025-2025-21\\Backend\\Backend.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\Idan\\source\\repos\\kanban-2025-2025-21\\Backend\\Backend.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Idan\\source\\repos\\kanban-2025-2025-21\\Backend\\Backend.csproj",
+        "projectName": "Backend",
+        "projectPath": "C:\\Users\\Idan\\source\\repos\\kanban-2025-2025-21\\Backend\\Backend.csproj",
+        "packagesPath": "C:\\Users\\Idan\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Idan\\source\\repos\\kanban-2025-2025-21\\Backend\\obj\\",
+=======
+    "C:\\Users\\NoaHe\\Source\\Repos\\kanban-2025-2025-21\\Backend\\Backend.csproj": {}
+>>>>>>> 1ea10e221322d6bee4e2c651b392533c4e07bc9f
   },
   "projects": {
     "C:\\Users\\NoaHe\\source\\repos\\kanban-2025-2025-21\\Backend\\Backend.csproj": {
@@ -12,12 +29,17 @@
         "projectPath": "C:\\Users\\NoaHe\\source\\repos\\kanban-2025-2025-21\\Backend\\Backend.csproj",
         "packagesPath": "C:\\Users\\NoaHe\\.nuget\\packages\\",
         "outputPath": "C:\\Users\\NoaHe\\source\\repos\\kanban-2025-2025-21\\Backend\\obj\\",
+>>>>>>> 75b2312e06688b2d86d064bd2662f0e5348a9199
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
+<<<<<<< HEAD
+          "C:\\Users\\Idan\\AppData\\Roaming\\NuGet\\NuGet.Config",
+=======
           "C:\\Users\\NoaHe\\AppData\\Roaming\\NuGet\\NuGet.Config",
+>>>>>>> 75b2312e06688b2d86d064bd2662f0e5348a9199
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
