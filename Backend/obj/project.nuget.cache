@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "IxYm2VmQMIU=",
+  "dgSpecHash": "o/fzp4Jr1V4=",
   "success": true,
-  "projectFilePath": "C:\\Users\\NoaHe\\Source\\Repos\\kanban-2025-2025-21\\Backend\\Backend.csproj",
+  "projectFilePath": "C:\\Users\\NoaHe\\source\\repos\\kanban-2025-2025-21\\Backend\\Backend.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\NoaHe\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\6.0.36\\microsoft.windowsdesktop.app.ref.6.0.36.nupkg.sha512",
     "C:\\Users\\NoaHe\\.nuget\\packages\\microsoft.netcore.app.ref\\6.0.36\\microsoft.netcore.app.ref.6.0.36.nupkg.sha512",
