@@ -80,5 +80,14 @@ namespace Tests
                 return false;
             return true;
         }
+
+        public void RunAll()
+        {
+            Console.WriteLine("🔹 TestLoggedInAfterRegister: " + TestLoggedInAfterRegister());
+            Console.WriteLine("🔹 TestLogin: " + TestLogin());
+            Console.WriteLine("🔹 TestWrongUsernameLogin: " + TestWrongUsernameLogin());
+            Console.WriteLine("🔹 TestWrongPasswordLogin: " + TestWrongPasswordLogin());
+            Console.WriteLine("🔹 TestLogout: " + TestLogout());
+        }
     }
 }

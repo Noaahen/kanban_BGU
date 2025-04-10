@@ -138,5 +138,18 @@ namespace Tests
                 return false;
             return true;
         }
+
+        public void RunAll()
+        {
+            Console.WriteLine("🔹 TestAddTaskSuccessfully: " + TestAddTaskSuccessfully());
+            Console.WriteLine("🔹 TestAddTaskWithUnexistedBoard: " + TestAddTaskWithUnexistedBoard());
+            Console.WriteLine("🔹 TestAddTaskWithDueBeforeCreation: " + TestAddTaskWithDueBeforeCreation());
+            Console.WriteLine("🔹 TestAddTaskWithWrongId: " + TestAddTaskWithWrongId());
+            Console.WriteLine("🔹 TestAddTaskWithWrongEmail: " + TestAddTaskWithWrongEmail());
+            Console.WriteLine("🔹 TestAddTaskWithNoTitle: " + TestAddTaskWithNoTitle());
+            Console.WriteLine("🔹 TestAddTaskLongTitle: " + TestAddTaskLongTitle());
+            Console.WriteLine("🔹 TestAddTaskLongDescription: " + TestAddTaskLongDescription());
+            Console.WriteLine("🔹 TestAddTaskCreationDate: " + TestAddTaskCreationDate());
+        }
     }
 }

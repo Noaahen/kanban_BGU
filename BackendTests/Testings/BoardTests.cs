@@ -113,5 +113,15 @@ namespace Tests
                 return false;
             return true;
         }
+
+        public void RunAll()
+        {
+            Console.WriteLine("🔹 CreateBoardWithValidValues: " + CreateBoardWithValidValues());
+            Console.WriteLine("🔹 CreateBoardWithOccupiedName: " + CreateBoardWithOccupiedName());
+            Console.WriteLine("🔹 CreateBoard_CaseInsensitiveName: " + CreateBoard_CaseInsensitiveName());
+            Console.WriteLine("🔹 DeleteBoard: " + DeleteBoard());
+            Console.WriteLine("🔹 DeleteNonExistentBoard: " + DeleteNonExistentBoard());
+            Console.WriteLine("🔹 CreateBoardsSameNameForDifferentUsers: " + CreateBoardsSameNameForDifferentUsers());
+        }
     }
 }
