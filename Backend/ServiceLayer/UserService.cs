@@ -8,7 +8,12 @@ namespace Backend.ServiceLayer
 {
     public class UserService
     {
-        private object _userFacade;
+        private readonly UserFacade _userFacade;
+
+        public UserService(UserFacade userFacade)
+        {
+            _userFacade = userFacade ?? throw new ArgumentNullException(nameof(userFacade));
+        }
 
         /// <summary>
         /// Attempts to log in a user with the provided credentials.
@@ -21,7 +26,15 @@ namespace Backend.ServiceLayer
         /// <postcondition>The user is marked as logged in.</postcondition>
         public Response<UserSL> Login(string username, string password)
         {
-            throw new NotImplementedException();
+            try
+            {
+                UserSL user = _userFacade.Login(username, password);
+                return new Response<UserSL>("", user);
+            }
+            catch (UnauthorizedAccessException)
+            {
+                throw;
+            }
         }
 
         /// <summary>
@@ -36,7 +49,15 @@ namespace Backend.ServiceLayer
         /// <postcondition>A new user is added to the system.</postcondition>
         public Response<UserSL> Register(string username, string password, string email)
         {
-            throw new NotImplementedException();
+            try
+            {
+                UserSL user = _userFacade.Register(username, password, email);
+                return new Response<UserSL>("", user);
+            }
+            catch (ArgumentException)
+            {
+                throw;
+            }
         }
 
         /// <summary>
@@ -47,7 +68,8 @@ namespace Backend.ServiceLayer
         /// <postcondition>The user's session is invalidated.</postcondition>
         public Response<object> Logout()
         {
-            throw new NotImplementedException();
+            _userFacade.Logout();
+            return new Response<object>("", null);
         }
     }
 }

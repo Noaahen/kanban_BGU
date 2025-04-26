@@ -20,9 +20,9 @@ namespace Backend.ServiceLayer
         {
             try
             {
-                Us = new UserService();
-                Bs = new BoardService();
-                Ts = new TaskService();
+                Us = new UserService(new UserFacade());
+                Bs = new BoardService(new BoardFacade());
+                Ts = new TaskService(new BoardFacade());
             }
             catch (Exception ex)
             {

@@ -8,7 +8,12 @@ namespace Backend.ServiceLayer
 {
     public class BoardService
     {
-        private object _boardFacade;
+        private readonly BoardFacade _boardFacade;
+
+        public BoardService(BoardFacade boardFacade)
+        {
+            _boardFacade = boardFacade ?? throw new ArgumentNullException(nameof(boardFacade));
+        }
 
         /// <summary>
         /// Creates a new board for a user.
@@ -21,7 +26,10 @@ namespace Backend.ServiceLayer
         /// <postcondition>A new board is created and associated with the user.</postcondition>
         public Response<BoardSL> CreateBoard(string boardName, string email)
         {
-            throw new NotImplementedException();
+            if (string.IsNullOrWhiteSpace(boardName) || string.IsNullOrWhiteSpace(email))
+                throw new ArgumentNullException("Board name and email cannot be null or empty.");
+            BoardSL board = _boardFacade.CreateBoard(boardName, email);
+            return new Response<BoardSL>("", board);
         }
 
         /// <summary>
@@ -35,7 +43,10 @@ namespace Backend.ServiceLayer
         /// <postcondition>The board is removed from the system.</postcondition>
         public Response<object> DeleteBoard(string boardName, string email)
         {
-            throw new NotImplementedException();
+            if (string.IsNullOrWhiteSpace(boardName) || string.IsNullOrWhiteSpace(email))
+                throw new ArgumentNullException("Board name and email cannot be null or empty.");
+            _boardFacade.DeleteBoard(boardName, email);
+            return new Response<object>("", null);
         }
 
         /// <summary>
@@ -51,7 +62,10 @@ namespace Backend.ServiceLayer
         /// <postcondition>The column's task limit is updated.</postcondition>
         public Response<object> LimitColumn(string boardName, int column, int limit, string email)
         {
-            throw new NotImplementedException();
+            if (limit < 0)
+                throw new ArgumentOutOfRangeException(nameof(limit), "Limit must be non-negative.");
+            _boardFacade.LimitColumn(boardName, column, limit, email);
+            return new Response<object>("", null);
         }
     }
 }

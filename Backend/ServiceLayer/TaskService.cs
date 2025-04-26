@@ -8,7 +8,12 @@ namespace Backend.ServiceLayer
 {
     public class TaskService
     {
-        private object _boardFacade;
+        private readonly BoardFacade _boardFacade;
+
+        public TaskService(BoardFacade boardFacade)
+        {
+            _boardFacade = boardFacade ?? throw new ArgumentNullException(nameof(boardFacade));
+        }
 
         /// <summary>
         /// Adds a new task to a board's backlog.
@@ -25,7 +30,10 @@ namespace Backend.ServiceLayer
         /// <postcondition>The new task is added to the board's backlog.</postcondition>
         public Response<TaskSL> AddTask(string boardName, string title, string description, string due, int id, string email)
         {
-            throw new NotImplementedException();
+            if (string.IsNullOrWhiteSpace(boardName) || string.IsNullOrWhiteSpace(title) || string.IsNullOrWhiteSpace(email))
+                throw new ArgumentNullException("Board name, title, or email cannot be null or empty.");
+            TaskSL task = _boardFacade.AddTask(boardName, title, description, due, id, email);
+            return new Response<TaskSL>("", task);
         }
 
         /// <summary>
@@ -41,7 +49,15 @@ namespace Backend.ServiceLayer
         /// <postcondition>The task is moved to the next column.</postcondition>
         public Response<object> MoveTask(string boardName, string column, int id, string email)
         {
-            throw new NotImplementedException();
+            try
+            {
+                _boardFacade.MoveTask(boardName, column, id, email);
+                return new Response<object>("", null);
+            }
+            catch (InvalidOperationException)
+            {
+                throw;
+            }
         }
 
         /// <summary>
@@ -60,7 +76,15 @@ namespace Backend.ServiceLayer
         /// <postcondition>The task fields are updated with the new values.</postcondition>
         public Response<object> UpdateTask(string boardName, string title, string description, string due, int id, string email, string column)
         {
-            throw new NotImplementedException();
+            try
+            {
+                _boardFacade.UpdateTask(boardName, title, description, due, id, email, column);
+                return new Response<object>("", null);
+            }
+            catch (KeyNotFoundException)
+            {
+                throw;
+            }
         }
     }
 }
