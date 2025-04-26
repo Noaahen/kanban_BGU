@@ -11,7 +11,7 @@ namespace Backend.ServiceLayer
     {
         private readonly BoardFacade _boardFacade;
 
-        public BoardService(BoardFacade boardFacade)
+        internal BoardService(BoardFacade boardFacade)
         {
             _boardFacade = boardFacade;
         }

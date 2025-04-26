@@ -11,9 +11,9 @@ namespace Backend.ServiceLayer
     {
         private readonly UserFacade _userFacade;
 
-        public UserService(UserFacade userFacade)
+        internal UserService(UserFacade userFacade)
         {
-            _userFacade = userFacade ?? throw new ArgumentNullException(nameof(userFacade));
+            _userFacade = userFacade;
         }
 
         /// <summary>

@@ -11,9 +11,9 @@ namespace Backend.ServiceLayer
     {
         private readonly BoardFacade _boardFacade;
 
-        public TaskService(BoardFacade boardFacade)
+        internal TaskService(BoardFacade boardFacade)
         {
-            _boardFacade = boardFacade ?? throw new ArgumentNullException(nameof(boardFacade));
+            _boardFacade = boardFacade;
         }
 
         /// <summary>
