@@ -13,5 +13,14 @@ namespace Backend.ServiceLayer
         public string Description { get; set; }
         public string CreationTime { get; set; }
         public int Id { get; set; }
+
+        public TaskSL(string title, string due, string description, string creatinTime, int id)
+        {
+            Title = title;
+            Due = due;
+            Description = description;
+            CreationTime = creatinTime;
+            Id = id;
+        }
     }
 }

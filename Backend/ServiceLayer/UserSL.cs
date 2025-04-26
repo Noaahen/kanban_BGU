@@ -12,5 +12,13 @@ namespace Backend.ServiceLayer
         public string Password { get; set; }
         public string Email { get; set; }
         public List<object> Boards { get; set; }
+
+        public UserSL(string username, string password, string email, List<object> boards)
+        {
+            Username = username;
+            Password = password;
+            Email = email;
+            Boards = boards;
+        }
     }
 }

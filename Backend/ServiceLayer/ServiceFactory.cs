@@ -18,7 +18,16 @@ namespace Backend.ServiceLayer
         /// <exception cref="InvalidOperationException">If service dependencies cannot be initialized.</exception>
         public ServiceFactory()
         {
-            throw new NotImplementedException();
+            try
+            {
+                Us = new UserService();
+                Bs = new BoardService();
+                Ts = new TaskService();
+            }
+            catch (Exception ex)
+            {
+                throw new InvalidOperationException("Failed to initialize services.", ex);
+            }
         }
     }
 }
