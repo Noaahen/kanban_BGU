@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using Backend.BuisnessLayer;
 
 namespace Backend.ServiceLayer
 {
@@ -12,7 +13,7 @@ namespace Backend.ServiceLayer
 
         public BoardService(BoardFacade boardFacade)
         {
-            _boardFacade = boardFacade ?? throw new ArgumentNullException(nameof(boardFacade));
+            _boardFacade = boardFacade;
         }
 
         /// <summary>
