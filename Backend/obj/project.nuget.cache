@@ -1,20 +1,8 @@
 {
   "version": 2,
-<<<<<<< HEAD
-  "dgSpecHash": "RkR0vaG76Ck=",
+  "dgSpecHash": "xpAuSzBsEDA=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Idan\\source\\repos\\kanban-2025-2025-21\\Backend\\Backend.csproj",
+  "projectFilePath": "C:\\Users\\Idan\\Source\\Repos\\kanban-2025-2025-21\\Backend\\Backend.csproj",
   "expectedPackageFiles": [],
-=======
-  "dgSpecHash": "o3fI3sho6l0=",
-  "success": true,
-  "projectFilePath": "C:\\Users\\NoaHe\\Source\\Repos\\kanban-2025-2025-21\\Backend\\Backend.csproj",
-  "expectedPackageFiles": [
-    "C:\\Users\\NoaHe\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\6.0.36\\microsoft.windowsdesktop.app.ref.6.0.36.nupkg.sha512",
-    "C:\\Users\\NoaHe\\.nuget\\packages\\microsoft.netcore.app.ref\\6.0.36\\microsoft.netcore.app.ref.6.0.36.nupkg.sha512",
-    "C:\\Users\\NoaHe\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\6.0.36\\microsoft.aspnetcore.app.ref.6.0.36.nupkg.sha512",
-    "C:\\Users\\NoaHe\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\6.0.36\\microsoft.netcore.app.host.win-x64.6.0.36.nupkg.sha512"
-  ],
->>>>>>> 75b2312e06688b2d86d064bd2662f0e5348a9199
   "logs": []
 }
