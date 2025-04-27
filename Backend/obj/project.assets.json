@@ -8,23 +8,39 @@
     "net6.0": []
   },
   "packageFolders": {
+<<<<<<< HEAD
     "C:\\Users\\Idan\\.nuget\\packages\\": {},
+=======
+    "C:\\Users\\hensh\\.nuget\\packages\\": {},
+>>>>>>> d6d6de52014f900f8eb9ba515e5eb824fd433d8e
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
+<<<<<<< HEAD
       "projectUniqueName": "C:\\Users\\Idan\\Source\\Repos\\kanban-2025-2025-21\\Backend\\Backend.csproj",
       "projectName": "Backend",
       "projectPath": "C:\\Users\\Idan\\Source\\Repos\\kanban-2025-2025-21\\Backend\\Backend.csproj",
       "packagesPath": "C:\\Users\\Idan\\.nuget\\packages\\",
       "outputPath": "C:\\Users\\Idan\\Source\\Repos\\kanban-2025-2025-21\\Backend\\obj\\",
+=======
+      "projectUniqueName": "C:\\Users\\hensh\\source\\repos\\kanban-2025-2025-21\\Backend\\Backend.csproj",
+      "projectName": "Backend",
+      "projectPath": "C:\\Users\\hensh\\source\\repos\\kanban-2025-2025-21\\Backend\\Backend.csproj",
+      "packagesPath": "C:\\Users\\hensh\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\hensh\\source\\repos\\kanban-2025-2025-21\\Backend\\obj\\",
+>>>>>>> d6d6de52014f900f8eb9ba515e5eb824fd433d8e
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
+<<<<<<< HEAD
         "C:\\Users\\Idan\\AppData\\Roaming\\NuGet\\NuGet.Config",
+=======
+        "C:\\Users\\hensh\\AppData\\Roaming\\NuGet\\NuGet.Config",
+>>>>>>> d6d6de52014f900f8eb9ba515e5eb824fd433d8e
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],

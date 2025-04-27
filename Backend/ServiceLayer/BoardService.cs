@@ -5,7 +5,7 @@ using System.Text;
 using System.Threading.Tasks;
 
 namespace Backend.ServiceLayer
-{// noa wsghkklk  
+{
     public class BoardService
     {
         private object _boardFacade;

@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using Backend.ServiceLayer;
 
 namespace Tests
 {
@@ -135,6 +136,19 @@ namespace Tests
             if (response.ErrorMsg == null || response.RetVal != null)
                 return false;
             return true;
+        }
+
+        public void RunAll()
+        {
+            Console.WriteLine("🔹 TestExistedEmailRegister: " + TestExistedEmailRegister());
+            Console.WriteLine("🔹 TestNoUsernameRegister: " + TestNoUsernameRegister());
+            Console.WriteLine("🔹 TestInvalidEmailRegister: " + TestInvalidEmailRegister());
+            Console.WriteLine("🔹 TestSuccessfullyRegister: " + TestSuccessfullyRegister());
+            Console.WriteLine("🔹 TestShortPasswordRegister: " + TestShortPasswordRegister());
+            Console.WriteLine("🔹 TestLongPasswordRegister: " + TestLongPasswordRegister());
+            Console.WriteLine("🔹 TestNonUpperPasswordRegister: " + TestNonUpperPasswordRegister());
+            Console.WriteLine("🔹 TestNonLowercasePasswordRegister: " + TestNonLowercasePasswordRegister());
+            Console.WriteLine("🔹 TestNonDigitsPasswordRegister: " + TestNonDigitsPasswordRegister());
         }
     }
 }

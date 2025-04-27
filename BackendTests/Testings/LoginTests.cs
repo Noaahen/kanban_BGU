@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using Backend.ServiceLayer;
 
 namespace Tests
 {
@@ -79,6 +80,15 @@ namespace Tests
             if (response.ErrorMsg != null || response.RetVal == null)
                 return false;
             return true;
+        }
+
+        public void RunAll()
+        {
+            Console.WriteLine("🔹 TestLoggedInAfterRegister: " + TestLoggedInAfterRegister());
+            Console.WriteLine("🔹 TestLogin: " + TestLogin());
+            Console.WriteLine("🔹 TestWrongUsernameLogin: " + TestWrongUsernameLogin());
+            Console.WriteLine("🔹 TestWrongPasswordLogin: " + TestWrongPasswordLogin());
+            Console.WriteLine("🔹 TestLogout: " + TestLogout());
         }
     }
 }

@@ -12,5 +12,13 @@ namespace Backend.ServiceLayer
         public List<TaskSL> Backlog { get; set; }
         public List<TaskSL> InProgress { get; set; }
         public List<TaskSL> Done { get; set; }
+
+        public BoardSL(string name, List<TaskSL> backLog, List<TaskSL> inProgress, List<TaskSL> done)
+        {
+            Name = name;
+            Backlog = backLog;
+            InProgress = inProgress;
+            Done = done;
+        }
     }
 }
