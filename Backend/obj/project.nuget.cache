@@ -1,8 +1,15 @@
 {
   "version": 2,
-  "dgSpecHash": "1GVtBBGTusA=",
+  "dgSpecHash": "RkR0vaG76Ck=",
   "success": true,
-  "projectFilePath": "C:\\Users\\hensh\\source\\repos\\kanban-2025-2025-21\\Backend\\Backend.csproj",
+  "projectFilePath": "C:\\Users\\Idan\\source\\repos\\kanban-2025-2025-21\\Backend\\Backend.csproj",
   "expectedPackageFiles": [],
-  "logs": []
+  "logs": [
+    {
+      "code": "Undefined",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "Problem reading the cache file C:\\Users\\Idan\\source\\repos\\kanban-2025-2025-21\\Backend\\obj\\project.nuget.cache : Invalid property identifier character: <. Path 'version', line 3, position 0."
+    }
+  ]
 }
