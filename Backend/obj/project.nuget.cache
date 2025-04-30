@@ -1,8 +1,12 @@
 {
   "version": 2,
+<<<<<<< HEAD
   "dgSpecHash": "1ELnOJma9Xk=",
+=======
+  "dgSpecHash": "huCg1iQPCh0=",
+>>>>>>> a6ffa71369d59898e6fa26340f55c8d95f95e709
   "success": true,
-  "projectFilePath": "C:\\Users\\hensh\\Source\\Repos\\kanban-2025-2025-21\\Backend\\Backend.csproj",
+  "projectFilePath": "C:\\Users\\Idan\\Source\\Repos\\kanban-2025-2025-21\\Backend\\Backend.csproj",
   "expectedPackageFiles": [],
   "logs": []
 }
