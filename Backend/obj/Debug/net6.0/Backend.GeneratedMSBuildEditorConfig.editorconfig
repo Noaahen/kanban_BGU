@@ -8,7 +8,11 @@ build_property.PlatformNeutralAssembly =
 build_property.EnforceExtendedAnalyzerRules = 
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = Backend
+<<<<<<< HEAD
 build_property.ProjectDir = C:\Users\Idan\Source\Repos\kanban-2025-2025-21\Backend\
+=======
+build_property.ProjectDir = C:\Users\hensh\Source\Repos\kanban-2025-2025-21\Backend\
+>>>>>>> c217e3f359e6e28a8458e7a764d45344c56aee62
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.EffectiveAnalysisLevelStyle = 6.0
