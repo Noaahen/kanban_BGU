@@ -14,19 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-<<<<<<< HEAD
       "projectUniqueName": "C:\\Users\\hensh\\Source\\Repos\\kanban-2025-2025-21\\Backend\\Backend.csproj",
       "projectName": "Backend",
       "projectPath": "C:\\Users\\hensh\\Source\\Repos\\kanban-2025-2025-21\\Backend\\Backend.csproj",
       "packagesPath": "C:\\Users\\hensh\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\hensh\\Source\\Repos\\kanban-2025-2025-21\\Backend\\obj\\",
-=======
-      "projectUniqueName": "C:\\Users\\Idan\\Source\\Repos\\kanban-2025-2025-21\\Backend\\Backend.csproj",
-      "projectName": "Backend",
-      "projectPath": "C:\\Users\\Idan\\Source\\Repos\\kanban-2025-2025-21\\Backend\\Backend.csproj",
-      "packagesPath": "C:\\Users\\Idan\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Idan\\Source\\Repos\\kanban-2025-2025-21\\Backend\\obj\\",
->>>>>>> cd67479221d0e5c65a2ccf87be352d0398192461
+      "outputPath": "C:\\Users\\hensh\\source\\repos\\kanban-2025-2025-21\\Backend\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
