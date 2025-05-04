@@ -9,7 +9,7 @@ namespace Tests
 {
     public class TaskTests
     {
-        private ServiceFactory _factory;
+        private ServiceFactory _factory = new ServiceFactory(new BoardFacade(), new UserFacade());
 
         /// <summary>
         /// Test adding a task successfully.

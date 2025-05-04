@@ -9,7 +9,7 @@ namespace Tests
 {
     public class RegistrationTests
     {
-        private ServiceFactory _factory;
+        private ServiceFactory _factory = new ServiceFactory(new BoardFacade(), new UserFacade());
 
         /// <summary>
         /// Test registering with an already existing email.

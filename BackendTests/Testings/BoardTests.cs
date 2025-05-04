@@ -9,7 +9,7 @@ namespace Tests
 {
     public class BoardTests
     {
-        private ServiceFactory _factory;
+        private ServiceFactory _factory = new ServiceFactory(new BoardFacade(), new UserFacade());
 
         /// <summary>
         /// Test creating a board with valid values.

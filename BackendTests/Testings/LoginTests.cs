@@ -9,7 +9,7 @@ namespace Tests
 {
     public class LoginTests
     {
-        private ServiceFactory _factory;
+        private ServiceFactory _factory = new ServiceFactory(new BoardFacade(), new UserFacade());
 
         /// <summary>
         /// Test login after successful registration.
